@@ -8,7 +8,7 @@ Investigate a simulated account takeover using a browser dashboard and synthetic
 2. In the repository, select **Code → Codespaces → Create codespace**. The development container starts the dashboard on port `8000`. Open the forwarded URL from the **Ports** tab and keep its visibility **Private**.
 3. GitHub Actions runs after each push. To run it manually, select **Actions → Lab evidence → Run workflow**. The manual control appears after the workflow is on the default branch.
 
-If the port is missing, run `python3 -m lab serve` from the Codespace terminal. The automatic startup log is at `/tmp/sign-in-lab.log`.
+If the dashboard is unavailable, run `bash .devcontainer/start-dashboard.sh` from the Codespace terminal. The startup log is at `/tmp/sign-in-lab.log`.
 
 ## Investigate and score
 

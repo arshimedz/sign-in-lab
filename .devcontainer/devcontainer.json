@@ -5,5 +5,5 @@
   "portsAttributes": {
     "8000": { "label": "Sign-in investigation lab", "onAutoForward": "notify" }
   },
-  "postStartCommand": "nohup python3 -m lab serve </dev/null >/tmp/sign-in-lab.log 2>&1 &"
+  "postStartCommand": ["bash", ".devcontainer/start-dashboard.sh"]
 }
